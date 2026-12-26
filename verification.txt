@@ -1,0 +1,165 @@
+Section 2. Images and geometry
+  [PASS] 2023-03-11 08:21:28 UT, 74.7 S 79.5 E, 32 km; 44.5e10 J of light give 1.1 kt
+  [PASS] tangent height of this point 30.1 km, 1.9 km less than its height
+  [PASS] the point is 158 km behind the tangent point, a cloud at 40 km seen at 31 km would be 340 km from it
+  [PASS] an element covers 1.17 km at 41,830 km; the limb runs towards 152 degrees there
+  [PASS] rounding to 0.1 degrees leaves up to 6 km along the limb and 4 km along the line of sight
+  [PASS] from its true position the satellite sees the point 1.1 km away along the limb and 0.4 km in height
+  [PASS] limb recorded at 08:29:39.98 and 08:39:39.97 UT, 8.2 and 18.2 minutes after the flash
+  [PASS] Sun 18 degrees above the horizon, its light turned by 92 degrees towards the satellite
+
+Section 3.1. The patch above the listed position
+  [PASS] score 97.2 after the fireball, 2.6 before it, threshold 8
+  [PASS] brightest at a tangent height of 31 km, 32.9 km above the listed position, 1 km along the limb
+  [PASS] 0.9 km above the listed altitude, less than one element of 1.17 km
+  [PASS] brightest element 106 counts before, 181 after; 1715 others at its height change by 5 at most
+
+Section 3.2. The same measure at other places and on other days
+  [PASS] 197 places in the three pairs of images known when the threshold was set score 5.1 at most
+    5343 places on 82 days measured in the images
+    9251 places on 143 days from the table
+  [PASS] 14,594 places on 225 days, highest score 12.3 (2026-03-16, -704 km)
+  [PASS] these days lie in months 2 and 3 of 2023 to 2026, the first after the fireball is 2023-03-22
+  [PASS] 8 reach the threshold, all at -704 km on lines 10604 to 10614
+  [PASS] on other days the last swath begins on line 10601 to 10603, its first ten lines cross the places at
+         -766, -735, -704 km
+  [PASS] in 6 images the sky is darker by 0.02 to 0.03 of its light eight lines after the start of the swath
+  [PASS] on 11 March 2023 it begins on lines 10601 and 10599, the patch lies on line 10791
+  [PASS] without the 128 places there 14,466 places, highest score 5.8; if 1 in 4800 reached the threshold, 19
+         of 20 such tests would show one
+  [PASS] 897 places within 62 km of the listed one, highest score 4.7
+  [PASS] the places lie between -859 and 1342 km; in the complete images of 11 March that at -1169 km has 8.4
+         before the fireball and 8.1 after it, its strongest points lie 20 to 22 km high within 5 km
+
+Section 3.3. Growth and motion (minutes after the flash, peak, light; heights, ends and width in km)
+    08:09:40 -12   3.9
+    08:19:40  -2   3.4
+    08:29:40   8 130.3 889 32.4 24 to 40  -1 to  +6  7
+    08:39:40  18  97.2 904 32.5 25 to 39  -4 to +10 14
+    08:49:40  28  61.4 935 31.9 24 to 38  -6 to +16 22
+    08:59:40  38  45.1 845 32.0 26 to 38  -8 to +22 30
+    09:09:40  48  38.1 680 32.4 26 to 38  -9 to +26 35
+    09:19:40  58  35.5 642 32.5 27 to 38 -13 to +30 43
+    09:29:40  68  26.6 538 32.7 27 to 38 -11 to +38 49
+  [PASS] all entries of Table 1
+  [PASS] no cell above five times the usual spread before the fireball, 99 to 191 in each image after it
+  [PASS] with limits of 8 and 12 the last width is 44 and 39 km
+  [PASS] light after an hour 0.60 of its first value, in a fixed area without a limit 0.68
+  [PASS] a point of the same light comes out 3 to 6 km wide and 5 to 8 km high
+    height   layer   ERA5    GFS   (speed along the limb, m/s)
+    26.9 km   -2.3   +0.8   +0.7
+    27.9 km   -1.9   +0.2   +1.4
+    28.9 km   -2.0   -0.4   -0.3
+    29.9 km   -1.0   -1.1   -3.5
+    30.9 km   +0.1   -1.7   -6.6
+    31.9 km   +0.6   -0.7   -3.7
+    32.9 km   +1.0   +0.3   -0.6
+    33.9 km   +1.5   +3.3   +1.5
+    34.9 km   +3.1   +7.7   +3.0
+    35.9 km   +6.0  +10.0   +4.4
+    36.9 km   +8.6   +7.8   +5.3
+    37.9 km   +7.6   +5.6   +6.2
+  [PASS] heights and speeds of the 12 layers in Figure 2
+  [PASS] standard deviation of their places 1.8 km at the time of the flash, 13 km in the last image
+  [PASS] they agree best 8 minutes after the flash, within 0.7 km
+  [PASS] difference from the wind 2.4 (ERA5) and 3.0 m/s (GFS), from still air 4.0, between the models 3.0
+  [PASS] correlation with the wind below 33 km -0.38 and -0.58
+
+Section 3.3. Colour at 08:29:40 UT, light as km2 of a white surface
+    0.47 um: 0.571 +- 0.019 (52 empty places, highest 0.069)
+    0.51 um: 0.434 +- 0.014 (56 empty places, highest 0.022)
+    0.64 um: 0.236 +- 0.023 (56 empty places, highest 0.047)
+    0.86 um: 0.191 +- 0.017 (56 empty places, highest 0.052)
+    1.61 um: 0.018 +- 0.014 (56 empty places, highest 0.034)
+    2.26 um: 0.024 +- 0.020 (56 empty places, highest 0.053)
+  [PASS] 0.47, 0.51, 0.64 and 0.86 um: 0.57, 0.43, 0.24 and 0.19 km2, uncertainties 0.02, 0.01, 0.02 and 0.02
+         km2
+  [PASS] 1.6 and 2.3 um: 1.3 and 1.2 times the uncertainty
+  [PASS] 3.0 times brighter at 0.47 than at 0.86 um, wavelength to the power -2.0
+
+Section 4. Shadow on the ice, correlation with the light lost in the image of NOAA-21
+  [PASS] enough clear ice with 4 km left out for clouds 1 to 15 km nearer, with 1 km left out for -4 to 15 km
+         nearer
+  [PASS] 4 km left out around clouds: 0.58 for a cloud 11 km nearer, 1 of 142,627 places within 300 km (about
+         160 separate ones) as good
+  [PASS] 1 km left out: 0.28 at 11 km, 3865 of 170,340 places as good; -0.08 at the listed position
+
+Section 5. Thirteen other fireballs
+  [PASS] 13 other fireballs above the limb with the Sun at most 4 degrees below the horizon, 9 of them since
+         2020; left out although the Sun stood above the horizon of its altitude: 2025-01-11 at 61 km
+  [PASS] 15 of 15 boxes reach from 10 km below the listed altitude to 8 km above it, but not below a tangent
+         height of 16 km
+  [PASS] limb recorded 0.6 to 9.7 minutes after the nominal times of these images
+  [PASS] other days near the nine later fireballs: 288 places against a dark sky score 5.1 at most, 180
+         against a bright sky 16.6
+  [PASS] other days near the four earlier ones: 126 places against a dark sky score 6.7 at most, 126 against a
+         bright sky 7.3
+  [PASS] usual spread on other days above 0.6 counts near the 6 fireballs with a bright sky; nearest to this
+         limit 2021-03-05 with 0.59 counts, 0.63 in the second image
+    fireball, position, altitude in km, energy in kt, minutes after it, angle of the sunlight, threshold, score
+    2017-07-13 09:30 23.1 N  60.7 E 35.0 0.23  2.5 12.5  70  8 22.0
+    2018-09-25 14:10 23.5 S  56.8 E 33.0 1.90  6.8 16.8   6  8  3.3
+    2021-03-05 13:50 81.1 S 141.1 E 32.5 0.13  9.6 19.6  12  8  9.9
+    2022-01-01 20:23 66.1 N 152.6 W 35.5 0.42  7.6 17.6  88  8  2.6
+    2023-12-30 21:04 63.4 S  79.9 E 37.0 0.65  5.0 14.9  97  8  3.1
+    2024-11-29 17:57 79.4 S  74.6 E 62.0 0.19  2.4 12.4  54  8  2.9
+    2026-03-23 19:23 54.6 N 144.1 W 35.0 0.17  7.2 17.2  67  8  9.4
+    2016-02-23 03:59 32.3 N  67.2 E 44.0 0.12  2.9 12.9 154 33  3.5
+    2018-01-15 02:18 52.0 S  57.2 E 43.6 0.55 10.5 20.5 152 33  3.2
+    2020-10-22 17:39 22.0 N 133.5 W 40.0 0.14  3.6 13.6  45 33  1.8
+    2022-02-17 03:53  5.4 N  56.4 E 32.4 0.20 11.2 21.2 151 33 15.6
+    2023-02-02 20:49 26.2 S 143.1 W 33.0 0.10  8.2 18.2  83 33 49.1
+    2024-02-26 11:21 22.9 N  57.1 E 33.1 0.13  2.1 12.1  45 33  3.1
+  [PASS] all entries of Table 2
+  [PASS] reach the threshold: 2017-07-13 (22.0), 2021-03-05 (9.9), 2026-03-23 (9.4), 2023-02-02 (49.1)
+  [PASS] 2017-07-13: tangent height 36 km (listed point 35 km), -5 km along the limb, 1.5 there before the
+         fireball
+  [PASS] 2021-03-05: tangent height 33 km (listed point 33 km), 6 km along the limb, 2.5 there before the
+         fireball
+  [PASS] 2026-03-23: tangent height 33 km (listed point 35 km), 14 km along the limb, 2.6 there before the
+         fireball
+  [PASS] 2023-02-02: tangent height 16 km (listed point 20 km), -26 km along the limb, 64.7 there before the
+         fireball
+  [PASS] 2018-09-25: 178 counts in the first image, 760 units at 28 km (listed point 23 km) and 11 km along
+         the limb, 1.6 before the fireball; 3.2 in the second, the Sun at -4.9 deg, 0.9 above the horizon of
+         the listed altitude
+  [PASS] 2025-01-11: 5 counts in the first image, 23 units at 43 km (listed point 44 km) and 13 km along the
+         limb, 2.4 before the fireball; 3.4 in the second, the Sun at -8.4 deg, 0.5 below the horizon of the
+         listed altitude
+  [PASS] 2022-01-01: the strongest patches within 200 km have 12.1, 8.1, 7.0, 8.0 units at 33 to 34 km (listed
+         point 35 km) and -28, -59, -96, -129 km along the limb, 2.9 before the fireball
+  [PASS] a steady drift of -57 m/s leads back to -1 km at the time of the fireball
+  [PASS] 2022-02-17: 9.8 to 20.4 units in 8 images from 1 to 71 minutes after the fireball, at 28 to 30 km
+         (listed point 23 km) and -8 to -3 km along the limb, 3.3 before it
+  [PASS] other days near 2017-07-13, 2021-03-05, 2026-03-23: 162 places score 6.7 at most
+  [PASS] new patches above 8 units near 6 of 13 fireballs, 5 of 7 against a dark sky (without 2023-12-30 and
+         2024-11-29); not by the rules: 2018-09-25, 2022-01-01, 2022-02-17
+  [PASS] the strongest patch in the two images after 6 others has 4.6 units
+  [PASS] counts per kt in the first image: 2017-07-13 30, 2018-09-25 94, 2021-03-05 35, 2022-01-01 7,
+         2022-02-17 40, 2026-03-23 26; 2023-03-11 36
+  [PASS] the cloud of 2023-03-11 is seen at an angle of 92 degrees; without the small angles of 2018-09-25 and
+         2021-03-05 the others have 7 to 40
+    2016-02-23: at this rate 4 counts, 5 units; other days 6.1 at most; strongest patch 2.8 counts
+    2018-01-15: at this rate 20 counts, 23 units; other days 7.3 at most; strongest patch 2.8 counts
+    2020-10-22: at this rate 5 counts, 4 units; other days 7.0 at most; strongest patch 2.4 counts
+    2023-02-02: at this rate 4 counts, 10 units; other days 16.6 at most; strongest patch 25.7 counts
+    2023-12-30: at this rate 23 counts, 77 units; other days 4.0 at most; strongest patch 1.1 counts
+    2024-02-26: at this rate 5 counts, 5 units; other days 10.5 at most; strongest patch 4.0 counts
+    2024-11-29: at this rate 7 counts, 26 units; other days 3.5 at most; strongest patch 0.8 counts
+  [PASS] a patch of this rate would have stood out near 2018-01-15, 2023-12-30, 2024-11-29
+
+Section 6. Other explanations
+  [PASS] the stars move by 2.5 degrees between two images, 1810 km at the distance of the cloud
+  [PASS] wind between 24 and 40 km 15 m/s at most; a cloud drifting in between two images needs 100 m/s
+  [PASS] air at 31 km 224 (ERA5) and 224 K (GFS), 29 K too warm for polar stratospheric clouds
+  [PASS] a cloud at 82 km seen at 31 km would be 810 km from the tangent point; the day is 79 days after the
+         solstice
+  [PASS] 23 objects re-entered on that day, 15 from orbits reaching 74.7 S, listed with 1 kg at most, 0 with
+         an hour
+  [PASS] 1.1 kt at 7.8 km/s are the energy of 151 t
+  [PASS] Mount Erebus is 2140 km and Heard Island 2420 km away
+
+Section 7. Limits
+  [PASS] seen from Meteosat-9 at 45.5 E the brightest part has a tangent height of 18 km
+
+69 of 69 checks passed

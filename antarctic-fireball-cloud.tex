@@ -1,0 +1,531 @@
+% Compile twice with pdfLaTeX or once with Tectonic. All references are embedded below.
+\documentclass[11pt,letterpaper,twoside]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,textwidth=6.26in,textheight=8.75in,centering,
+            headheight=14pt,headsep=18pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{23,55,87}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+    pdfauthor={Zachary J. Lewis},
+    pdftitle={A cloud after the 11 March 2023 Antarctic fireball in Himawari-9 limb images},
+    pdfsubject={Meteoroids and satellite images},
+    pdfkeywords={fireball, bolide, meteoric dust, Himawari-9, limb, CNEOS, Antarctica}]{hyperref}
+\urlstyle{same}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{2.0em}
+\clubpenalty=10000
+\widowpenalty=9000
+\displaywidowpenalty=6000
+\raggedbottom
+\setlength{\belowcaptionskip}{5pt}
+\setlength{\tabcolsep}{5pt}
+
+\theoremstyle{definition}
+\newtheorem{result}{Result}[section]
+\newcommand{\degr}{^\circ}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\makeatletter
+\def\ps@paper{%
+ \def\@oddhead{\normalfont\small\color{ink}\hfil
+    \textsc{A cloud after the 11 March 2023 Antarctic fireball}\hfil\llap{\thepage}}%
+ \def\@evenhead{\normalfont\small\color{ink}\rlap{\thepage}\hfil
+    \textsc{Zachary J. Lewis}\hfil}%
+ \let\@oddfoot\@empty\let\@evenfoot\@empty}
+\makeatother
+\pagestyle{paper}
+
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+  {\color{ink}\LARGE\bfseries A Cloud after the 11 March 2023 Antarctic\\[3pt]
+      Fireball in Himawari-9 Limb Images\par}
+  \vspace{1em}
+  {\large Zachary J. Lewis\par}
+  \vspace{.3em}
+  {\small Independent researcher\quad
+     \href{mailto:zachthinksmedia@gmail.com}{\texttt{zachthinksmedia@gmail.com}}\par}
+  \vspace{.65em}
+  {\small December 2026\par}
+\end{center}
+
+\begin{abstract}
+U.S.\ Government sensors detected a fireball 32~km above East Antarctica on 11 March 2023,
+08:21:28 UT, with an impact energy of 1.1~kt. We report images of the cloud that it very
+probably left. The weather satellite Himawari-9 records the dark sky just above the Earth's
+edge. A small bright patch stands there in all seven images taken 8 to 68 minutes after the
+fireball and in neither of the two before it. Its brightest part lies 1~km from the listed
+position along the edge and, if the cloud stands there, about 33~km above sea level. The
+images give no distance. The cloud first reached from about 24 to 40~km in height, and
+within an hour it grew to a width of about 50~km. The score that measures such patches is 97
+here. At 14,466 other places on 225 days it is at most 5.8, and at 128 places at a seam of
+the images, left out after their scores were seen, at most 12.3. After six of 13 other
+listed fireballs such a patch also appeared near their listed positions. Three of these we
+found only by looking at the images afterwards.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+The material that a meteoroid loses in a bright fireball can form a cloud that lasts for
+hours \cite{borovicka2020}. The Center for Near Earth Object Studies (CNEOS) of NASA lists
+fireballs detected by U.S.\ Government sensors \cite{cneos}. One entry is the fireball of 11
+March 2023, 08:21:28 UT, at $74.7\degr$S, $79.5\degr$E and an altitude of 32.0~km, over the
+ice of East Antarctica. From the radiated energy of $44.5\times10^{10}$~J the formula of
+Brown et al.\ \cite{brown2002} gives an impact energy of 1.1~kt (kilotons of TNT).
+
+The weather satellite Himawari-9 of the Japan Meteorological Agency stands above the equator
+at $140.7\degr$E and takes an image of the full Earth disk every ten minutes
+\cite{bessho2016,himawari}. Seen from there, the place of the fireball lies near the Earth's
+limb, the edge of the disk, and a cloud 32~km above it stands against the dark sky, which
+the images also record.
+
+\begin{result}\label{res:main}
+The first image after the fireball shows a bright patch above the limb, in the direction of
+the listed position and, if the cloud stands there, at a height close to the listed
+altitude. Two minutes before the fireball it was not there. Within an hour it grew from a
+narrow column to a streak about 50~km wide. It is very probably the cloud of the fireball.
+\end{result}
+
+\paragraph{Earlier work.} The closest precedent is the cloud of the Chelyabinsk fireball of
+15 February 2013. MTSAT-2, a forerunner of Himawari at almost the same position, recorded it
+beyond the limb, as Lindstrom \cite{lindstrom2013} showed in a web post of the same day and
+Miller et al.\ \cite{miller2013} described in detail. Klekociuk et al.\ \cite{klekociuk2005}
+followed the trail of a large fireball off Antarctica in 2004 in infrared images for over an
+hour, and a laser sounder met its dust 7.5 hours later. Geostationary satellites also
+recorded the clouds over Sudan in 2008 \cite{borovicka2009}, the Bering Sea in 2018
+\cite{borovicka2020} and Queensland in May 2023 \cite{silber2026}, the last with Himawari-9.
+A public project of December 2026 shows the clouds of three other listed fireballs, one of
+them with Himawari-8 \cite{archivefinds2026}. The flash of another fireball
+\cite{schmit2021}, mesospheric clouds \cite{tsuda2018} and volcanic haze \cite{prata2024}
+have been seen above the limb with Himawari. For the fireball of 11 March 2023 we found the
+entry and the light-curve report of U.S.\ Government sensors \cite{cneos,report}, but no
+report of its cloud.
+
+\section{Images and geometry}\label{sec:images}
+
+We use the raw counts, the stored values of brightness, of the nine images of 11 March 2023
+from 08:00 to 09:20 UT in the open archive of NOAA \cite{himawari}. Band 1 records blue
+light of 0.47~$\mu$m, and one of its picture elements covers 1.17~km at the listed position,
+41,830~km from the satellite. The imager scans the disk in swaths, strips that follow one
+another from north to south, and reaches this place 9~min 40~s after the nominal time, so
+that the first image after the fireball is that of 08:29:40 UT, 8.2 minutes later.
+
+The tangent height of a line of sight is its smallest height above sea level. We use tangent
+heights of 20~km and more, above all ordinary weather, where refraction can be neglected. A
+point 32~km above the listed position has a tangent height of 30.1~km, because the line of
+sight is lowest 158~km in front of it, and for a cloud at the listed position we add 1.9~km.
+An image does not give the distance. A cloud seen at a tangent height of 31~km would stand
+40~km high if it were 340~km from the lowest point of the line of sight. The rounding of the
+list to $0.1\degr$ leaves up to 6~km of uncertainty along the limb and 4~km along the line
+of sight. The grid of the images belongs to the nominal position of the satellite. Its true
+position, given in the files, shifts the listed position by up to 1.1~km along the limb and
+0.4~km in height.
+
+\section{The cloud}\label{sec:cloud}
+
+\subsection{A patch above the listed position}\label{sec:patch}
+
+Figure~\ref{fig:images} shows the sky above the listed position. It is empty two minutes
+before the fireball. Ten minutes later there is a narrow bright column, where one picture
+element rose from 106 to 181 counts, while 1715 others at the same height, 20 to 600~km
+away, changed by 5 at most.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/images.pdf}
+\caption{The sky above the listed position (circle) in blue light on 11 March 2023, in counts
+above a smooth sky fitted to the surroundings. Each square is one picture element. South-southeast is
+to the right, and the heights hold for a cloud at the listed position. Made from Himawari-9 data of the Japan
+Meteorological Agency, processed by the author.}
+\label{fig:images}
+\end{figure}
+
+To compare this patch with other places we subtract a smooth function of height and place
+and a running median over 61~km along the limb, average over 3~km along the limb and 5~km in
+height, and divide by the usual spread of these values at the same tangent height, a
+standard deviation estimated from their median deviation. The score of a place is the
+strength of the weaker of two patches in successive images, at most 8~km apart along the
+limb and 3~km in height, within a box 31~km long at tangent heights from 20 to 38~km.
+
+The place, the box, the measure and a threshold of 8 were fixed before we opened any image
+of Himawari-9 from after the fireball. By then 197 other places had given 5.1 at most. The
+score is 97.2 after the fireball and 2.6 before it. The patch is brightest at a tangent
+height of 31~km, which is 32.9~km above the listed position, and 1~km from this place along
+the limb. The height exceeds the listed altitude of 32.0~km by 0.9~km, less than one picture
+element. The list is rounded, so part of this agreement is chance.
+
+\subsection{Other places and other days}\label{sec:places}
+
+After this result we applied the measure to other places along the limb and to the same
+times on 224 other days in February and March of 2023 to 2026, none within ten days after
+the fireball (Figure~\ref{fig:comparison}a). Of these 14,594 places, which do not overlap,
+eight reach the threshold, the highest with 12.3. All eight lie 704~km from the listed
+position at a seam of the images, the border between two swaths. About eight lines after the
+beginning of the last swath the sky becomes darker by 0.02 to 0.03 of its brightness, as we
+measured in six images. The first ten lines of this swath cross three neighbouring positions
+along the limb. We left out the 128 places there after the high scores had appeared. The
+other 14,466 places give 5.8 at most. If 1 in 4800 such places reached the threshold, 19 of
+20 such tests would show at least one. The 897 places within 62~km of the listed one give
+4.7 at most. The cloud itself lies well inside the last swath. We had read only the end of
+each file, so no place counted lies farther than 859~km to the north-northwest. In the
+complete images of 11 March the place at 1169~km has 8.4 before the fireball and 8.1 after
+it, from a faint edge about 20~km high that stands still.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/comparison.pdf}
+\caption{(a) Scores of 14,594 other places on 225 days, with the 128 at the seam in dark grey, and of the cloud (dot). (b) Speed of twelve layers of the cloud along the limb, positive to the south-southeast.
+The lines give the wind above the listed position in two weather models.}
+\label{fig:comparison}
+\end{figure}
+
+\subsection{Growth, motion and colour}\label{sec:growth}
+
+Table~\ref{tab:growth} follows the cloud, outlined by values above five times the usual
+spread. Before the fireball none within 60~km of the listed position is as high. The cloud
+first reached from 24 to 40~km and was a few kilometres wide, as a point appears 3 to 6~km
+wide and 5 to 8~km high in this measure. Its mean height stayed near 32~km, and its width
+grew to 49~km (39~km with a limit of 12). The light fell to 0.60 of its first value (0.68 in
+a fixed area). We examined no later images.
+
+\begin{table}[t]
+\centering
+\caption{The cloud after the fireball. Peak is the highest value in units of the usual
+spread, light the sum of the counts over squares of 1~km. Heights hold for a cloud at the listed position.}
+\label{tab:growth}
+\small
+\begin{tabular}{@{}lrrrcccr@{}}
+\toprule
+Time (UT) & Minutes & Peak & Light & Mean height & Heights & Along limb & Width\\
+ & & & (counts) & (km) & (km) & (km) & (km)\\
+\midrule
+08:29:40 &  8 & 130.3 & 889 & 32.4 & 24 to 40 & $-1$ to $+6$   &  7\\
+08:39:40 & 18 &  97.2 & 904 & 32.5 & 25 to 39 & $-4$ to $+10$  & 14\\
+08:49:40 & 28 &  61.4 & 935 & 31.9 & 24 to 38 & $-6$ to $+16$  & 22\\
+08:59:40 & 38 &  45.1 & 845 & 32.0 & 26 to 38 & $-8$ to $+22$  & 30\\
+09:09:40 & 48 &  38.1 & 680 & 32.4 & 26 to 38 & $-9$ to $+26$  & 35\\
+09:19:40 & 58 &  35.5 & 642 & 32.5 & 27 to 38 & $-13$ to $+30$ & 43\\
+09:29:40 & 68 &  26.6 & 538 & 32.7 & 27 to 38 & $-11$ to $+38$ & 49\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Twelve layers, 1~km apart and each averaged over 5~km in height, can be followed through all
+seven images. With a constant speed fitted to each, their places at the time of the flash
+agree within a standard deviation of 1.8~km, against 13~km in the last image, about as
+expected for an upright column that formed at that time. They agree best, within 0.7~km, 8
+minutes after the flash, so that the column was not quite upright or the speeds not quite
+constant. Their speeds differ from the mean wind of 08 and 09~UT by 2.4~m/s (root mean
+square) in the weather model ERA5 \cite{hersbach2020} and by 3.0~m/s in GFS \cite{gfs},
+against 4.0~m/s for still air (Figure~\ref{fig:comparison}b). Below 33~km the correlations
+are negative, but that with ERA5 at 09~UT alone is positive. As the two models differ by
+3.0~m/s, the wind is only weak support.
+
+At 08:29:40 UT the cloud was as bright as a white surface of 0.57, 0.43, 0.24 and
+0.19~km$^2$ under vertical sunlight at wavelengths of 0.47, 0.51, 0.64 and 0.86~$\mu$m, with
+uncertainties of 0.01 to 0.02~km$^2$. The values are not corrected for light lost in air and
+ozone on the way. At 1.6 and 2.3~$\mu$m the cloud is not seen: the light is only 1.3 and 1.2
+times the uncertainty. The light falls about with the second power of the wavelength. Unless
+the material itself has a strong colour, such light comes mainly from grains smaller than
+the wavelength, which scatter little in the infrared. The dust of the Bering Sea fireball of
+2018, by contrast, was dark in blue and bright in red light \cite{borovicka2020}. The colour
+does not tell rock dust from soot.
+
+\section{Shadow on the ice}\label{sec:shadow}
+
+With the Sun $18\degr$ above the horizon, a cloud above the listed position throws its
+shadow on the ice far to the side. We compared the red light in an image of the satellite
+NOAA-21 from 08:41:51 UT with that in an image of NOAA-20 from before the fireball, and
+computed the shadow from the limb image of 08:39:40 UT for clouds up to 15~km nearer or
+farther than the listed position. A cloud 11~km nearer to the satellite fits best, with a
+correlation of 0.58 over the shadow and 8~km around it, when ice within 4~km of ordinary
+clouds is left out. Only clouds 1 to 15~km nearer can be tested, since for the others less
+than half of the ice is clear. Of 142,627 other places 45 to 300~km away, which overlap and
+correspond to about 160 separate ones, one fits as well, or 92 with 2~km around the shadow.
+With 1~km, our first choice, the best correlation is 0.28, against $-0.08$ at the listed
+position, and 3865 of 170,340 places fit as well.
+
+This evidence is weak, because the distance was fitted and 11~km is more than the rounding
+of the list allows. An image of Suomi NPP from 09:09:14 UT, when the cloud was much wider
+and fainter (Table~\ref{tab:growth}), shows nothing clear, and the dark streak that fits the
+shadow was known to us before the limb images. Two earlier searches, for a shadow as large
+as that of another fireball and for a colour unlike that of ordinary cloud shadows, had not
+met their criteria.
+
+\section{Thirteen other fireballs}\label{sec:others}
+
+After the main result we searched for clouds of other fireballs. Since July 2015, when the
+archive of images begins \cite{himawari}, the list has 13 others whose cloud, at the listed
+position and altitude, would have stood more than 15~km above the limb of Himawari-8 or
+Himawari-9, with the Sun at most $4\degr$ below the horizon ten minutes after the fireball
+(Table~\ref{tab:others}). We used the first two images that show the listed position at
+least two minutes after the fireball. The box reached 30~km to either side of this position
+and from 10~km below the listed altitude to 8~km above it, but not below a tangent height of
+16~km. The two patches could be 15~km apart along the limb. The threshold was 8 against a
+dark sky, where 288 places on other days had given 5.1 at most, and 33 against a bright and
+patchy one, where 180 had given 16.6. A sky counted as bright if its usual spread on these
+days exceeded 0.6 counts in the first of the two images. That of 5 March 2021 is close to
+this limit, with 0.59 counts there and 0.63 in the second image.
+
+We fixed these rules before we opened any image from after the nine fireballs since 2020.
+The four earlier ones, whose images the archive stores under other names, we overlooked at
+first and measured later by the same rules. Near them 252 places on other days give 7.3 at
+most.
+
+\begin{table}[t]
+\centering
+\caption{Thirteen other listed fireballs above the limb of Himawari-8 or Himawari-9, with the
+minutes to the two images used and the angle by which sunlight is turned to the satellite. An
+asterisk marks a patch that we found only afterwards, a dagger an ordinary high cloud.}
+\label{tab:others}
+\small
+\begin{tabular}{@{}llrrrrrr@{\hspace{6pt}}}
+\toprule
+Fireball (UT) & Position & Altitude & Energy & \multicolumn{2}{c}{Images} & Angle & Score\\
+ & & (km) & (kt) & \multicolumn{2}{c}{(min)} & & \\
+\midrule
+\multicolumn{8}{@{}l}{Dark sky, threshold 8}\\
+13 July 2017, 09:30      & $23.1\degr$N, $60.7\degr$E  & 35.0 & 0.23 &  2.5 & 12.5 &  $70\degr$ & 22.0\\
+25 September 2018, 14:10 & $23.5\degr$S, $56.8\degr$E  & 33.0 & 1.90 &  6.8 & 16.8 &   $6\degr$ &  3.3\rlap{*}\\
+5 March 2021, 13:50      & $81.1\degr$S, $141.1\degr$E & 32.5 & 0.13 &  9.6 & 19.6 &  $12\degr$ &  9.9\\
+1 January 2022, 20:23    & $66.1\degr$N, $152.6\degr$W & 35.5 & 0.42 &  7.6 & 17.6 &  $88\degr$ &  2.6\rlap{*}\\
+30 December 2023, 21:04  & $63.4\degr$S, $79.9\degr$E  & 37.0 & 0.65 &  5.0 & 14.9 &  $97\degr$ &  3.1\\
+29 November 2024, 17:57  & $79.4\degr$S, $74.6\degr$E  & 62.0 & 0.19 &  2.4 & 12.4 &  $54\degr$ &  2.9\\
+23 March 2026, 19:23     & $54.6\degr$N, $144.1\degr$W & 35.0 & 0.17 &  7.2 & 17.2 &  $67\degr$ &  9.4\\
+\midrule
+\multicolumn{8}{@{}l}{Bright sky, threshold 33}\\
+23 February 2016, 03:59  & $32.3\degr$N, $67.2\degr$E  & 44.0 & 0.12 &  2.9 & 12.9 & $154\degr$ &  3.5\\
+15 January 2018, 02:18   & $52.0\degr$S, $57.2\degr$E  & 43.6 & 0.55 & 10.5 & 20.5 & $152\degr$ &  3.2\\
+22 October 2020, 17:39   & $22.0\degr$N, $133.5\degr$W & 40.0 & 0.14 &  3.6 & 13.6 &  $45\degr$ &  1.8\\
+17 February 2022, 03:53  & $5.4\degr$N, $56.4\degr$E   & 32.4 & 0.20 & 11.2 & 21.2 & $151\degr$ & 15.6\rlap{*}\\
+2 February 2023, 20:49   & $26.2\degr$S, $143.1\degr$W & 33.0 & 0.10 &  8.2 & 18.2 &  $83\degr$ & 49.1\rlap{\dag}\\
+26 February 2024, 11:21  & $22.9\degr$N, $57.1\degr$E  & 33.1 & 0.13 &  2.1 & 12.1 &  $45\degr$ &  3.1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Four of the 13 reach their threshold. The patch of 2 February 2023 is an ordinary high cloud
+that was already there, so the threshold for a bright sky was too low. The patches of 13
+July 2017, 5 March 2021 and 23 March 2026 were absent before the fireball. They are
+brightest at tangent heights of 36, 33 and 33~km, where the listed points have 35, 33 and
+35~km, and lie 5, 6 and 14~km from them along the limb. On other days 162 places near these
+three fireballs give 6.7 at most. The patches are probably the clouds of these fireballs.
+
+Three more patches we found only by looking at the images afterwards. They too were absent
+before the fireball, but our rules miss them, each for a different reason. That of 25
+September 2018 is the brightest of all, with 178 counts above the sky (averaged as in
+Section~\ref{sec:patch}), 11~km from the listed position. It is gone in the second image,
+when the Sun had almost set even at the listed altitude. That of 1 January 2022 moves by
+31~km between the two images, more than the 15~km allowed. Its steady drift in four images
+leads back to within 2~km of the listed position at the time of the fireball. That of 17
+February 2022 stays below the threshold for a bright sky, but it stands 3 to 8~km from the
+listed position in all eight images taken 1 to 71 minutes after the fireball. These
+distances are along the limb. The three patches are brightest at tangent heights of 28, 33
+to 34 and 28 to 30~km, where the listed points have 23, 35 and 23~km.
+
+So a new patch appeared near six of the 13 listed positions, among them five of the seven
+against a dark sky. This supports the main result. The limit on the Sun left out one more
+fireball whose altitude was still in sunlight, that of 11 January 2025 at 61~km. A patch
+with 23 times the usual spread followed it too, 13~km away, and was gone after sunset there.
+
+Per kiloton the six patches reach 7 to 94 counts in the first image used, and the cloud of
+11 March 2023, seen at an angle of $92\degr$, reaches 36. This is rough, as grains scatter
+more light at small angles. Without 25 September 2018 and 5 March 2021, where the angle was
+small, the range is 7 to 40. At 36 counts per kiloton those of 15 January 2018, 30 December
+2023 and 29 November 2024, the last at 62~km, would have left patches of 20, 23 and 7
+counts, but the strongest there have 2.8, 1.1 and 0.8. Near the other four the bright sky
+would hide one.
+
+\section{Other explanations}\label{sec:other}
+
+The patch appeared between two images taken ten minutes apart. A cloud drifting in from
+outside the 60~km around the listed position would have needed 100~m/s, and the wind at
+heights of 24 to 40~km was 15~m/s at most. In ten minutes stars move by 1810~km at the
+distance of the cloud, and planets and the Moon nearly as far.
+
+Polar stratospheric clouds form in winter at temperatures below about 195~K
+\cite{salawitch2023}, and the air at 31~km had 224~K in both models. Mesospheric clouds
+typically occur until about 60 days after the summer solstice \cite{tsuda2018}, and the
+fireball came after 79 days. Volcanic haze lies in extended layers \cite{prata2024}, and the
+volcanoes Mount Erebus and Heard Island are over 2100~km away.
+
+The catalogue of McDowell \cite{gcat} lists no launch on 10 and 11 March 2023, and 23
+re-entries on 11 March. Of these objects 15 came from orbits that reach $74.7\degr$S. They
+are listed without hour or place and with 1~kg each at most, while the energy of the
+fireball corresponds to 151~t at an orbital speed of 7.8~km/s. A balloon would remain a
+point. A detector fault or a reflection in the instrument would not appear in four bands and
+seven images with layers that move apart.
+
+\section{Limitations}\label{sec:limits}
+
+One satellite gives only a direction. That the cloud belongs to the fireball follows from
+the time, the place along the limb and, for a cloud at the listed position, the height. What
+the grains are made of and how much material the cloud held remain open.
+
+We chose this fireball in an earlier search, apart from that of Section~\ref{sec:others},
+among seven listed daylight events of at least 1~kt that an imaging satellite in low orbit
+had passed within 25 minutes and of which no cloud had been published. Of the other six, one
+lay mostly outside the daily images, and five gave no sign of a thick dust cloud.
+
+The weather satellite Meteosat-9, at $45.5\degr$E \cite{oscar}, had the brightest part of
+the cloud at a tangent height of 18~km, against a brighter sky. We have not looked at its
+images, nor at infrasound recordings. If the images are good enough to show the cloud and do
+not, our interpretation is wrong. The same holds if an object proves to have re-entered at
+this place and minute. The images of the Korean satellite GK-2A contain no sky above about
+12~km.
+
+\section{Data and verification}\label{sec:verification}
+
+The program \code{verify.py} recomputes the numbers in this paper from the files in
+\code{data/} and compares them with the printed values. It does not cover numbers quoted
+from other works, the order of our steps, the images of Suomi NPP and GK-2A, the search for
+launches, the two earlier searches for a shadow and the search in which we chose the
+fireball. The scores of 143 other days, the scores and spreads of other days near the 13
+fireballs, the light lost on the ice and the computed shadows are included as finished
+tables and maps. The expected output is in \code{verification.txt}, and all files are at
+\href{https://github.com/ZachL111/antarctic-fireball-cloud}{\mbox{github.com/ZachL111/antarctic-fireball-cloud}}.
+
+\paragraph{Data and acknowledgements.} Himawari-8/9 data: Japan Meteorological Agency, from
+the open archive of NOAA \cite{himawari}, which also holds the images of the Joint Polar
+Satellite System and of GK-2A (Korea Meteorological Administration) and the output of GFS.
+The values from ERA5 contain modified Copernicus Climate Change Service information 2026.
+Neither the European Commission nor ECMWF is responsible for any use that may be made of it.
+The fireball list comes from CNEOS at NASA's Jet Propulsion Laboratory, the launches and
+re-entries from GCAT \cite{gcat}. Sources, terms and details are in \code{data/README.md}.
+
+\section*{AI assistance and verification}
+
+This is an unrefereed preprint and has not undergone human peer review. Zachary J.\ Lewis is
+the sole author. The author credits Claude Opus 5.6 and Claude Fable 5.2 (Anthropic) as AI
+research assistants. AI tools helped find the cloud, write the analysis code and prepare the
+manuscript. The checks in \code{verify.py} cover the arithmetic and the stated comparisons,
+not the correctness of the source data.
+
+{\small
+\begin{thebibliography}{99}
+\bibitem{bessho2016}
+K.~Bessho et al.,
+\emph{An Introduction to Himawari-8/9 -- Japan's New-Generation Geostationary Meteorological Satellites},
+J.\ Meteor.\ Soc.\ Japan \textbf{94} (2016), 151--183.
+\href{https://doi.org/10.2151/jmsj.2016-009}{doi:10.2151/jmsj.2016-009}.
+
+\bibitem{borovicka2009}
+J.~Borovi\v{c}ka and Z.~Charv\'at,
+\emph{Meteosat observation of the atmospheric entry of 2008 TC$_3$ over Sudan and the associated dust cloud},
+Astron.\ Astrophys.\ \textbf{507} (2009), 1015--1022.
+\href{https://doi.org/10.1051/0004-6361/200912639}{doi:10.1051/0004-6361/200912639}.
+
+\bibitem{borovicka2020}
+J.~Borovi\v{c}ka et al.,
+\emph{Satellite observation of the dust trail of a major bolide event over the Bering Sea on December 18, 2018},
+Astron.\ Astrophys.\ \textbf{644} (2020), A58.
+\href{https://doi.org/10.1051/0004-6361/202039393}{doi:10.1051/0004-6361/202039393}.
+
+\bibitem{brown2002}
+P.~Brown, R.~E. Spalding, D.~O. ReVelle, E.~Tagliaferri, and S.~P. Worden,
+\emph{The flux of small near-Earth objects colliding with the Earth},
+Nature \textbf{420} (2002), 294--296.
+\href{https://doi.org/10.1038/nature01238}{doi:10.1038/nature01238}.
+
+\bibitem{hersbach2020}
+H.~Hersbach et al.,
+\emph{The ERA5 global reanalysis},
+Q.\ J.\ R.\ Meteorol.\ Soc.\ \textbf{146} (2020), 1999--2049.
+\href{https://doi.org/10.1002/qj.3803}{doi:10.1002/qj.3803}.
+
+\bibitem{himawari}
+Japan Meteorological Agency,
+\emph{JMA Himawari-8/9}, Registry of Open Data on AWS,
+\href{https://registry.opendata.aws/noaa-himawari}{registry.\allowbreak opendata.\allowbreak aws/\allowbreak noaa-himawari}, read 24 December 2026.
+
+\bibitem{klekociuk2005}
+A.~R. Klekociuk et al.,
+\emph{Meteoritic dust from the atmospheric disintegration of a large meteoroid},
+Nature \textbf{436} (2005), 1132--1135.
+\href{https://doi.org/10.1038/nature03881}{doi:10.1038/nature03881}.
+
+\bibitem{lindstrom2013}
+S.~Lindstrom,
+\emph{Satellite Views of Meteor Vapor Trail Over Russia},
+CIMSS Satellite Blog, University of Wisconsin--Madison, 15 February 2013.
+\href{https://cimss.ssec.wisc.edu/satellite-blog/archives/12356}{cimss.ssec.wisc.edu/satellite-blog/archives/12356}.
+
+\bibitem{gcat}
+J.~C. McDowell,
+\emph{General Catalog of Artificial Space Objects},
+release 1.8.9 (6 November 2026). \href{https://planet4589.org/space/gcat}{planet4589.org/space/gcat}, read 24 December 2026.
+
+\bibitem{miller2013}
+S.~D. Miller et al.,
+\emph{Earth-viewing satellite perspectives on the Chelyabinsk meteor event},
+Proc.\ Nat.\ Acad.\ Sci.\ U.S.A.\ \textbf{110} (2013), 18092--18097.
+\href{https://doi.org/10.1073/pnas.1307965110}{doi:10.1073/pnas.1307965110}.
+
+\bibitem{cneos}
+NASA/JPL Center for Near Earth Object Studies, \emph{Fireball and Bolide Data},
+\href{https://cneos.jpl.nasa.gov/fireballs/}{cneos.jpl.nasa.gov/\allowbreak fireballs}, read 24 December 2026.
+
+\bibitem{report}
+NASA/JPL Center for Near Earth Object Studies, \emph{Fireballs: Lightcurve Data}, report \emph{Bolide Detection Notification: 2023-070},
+\href{https://cneos.jpl.nasa.gov/fireballs/lc/2023.070.082128.txt}{cneos.jpl.nasa.gov/\allowbreak fireballs/lc/\allowbreak 2023.070.082128.txt},
+read 24 December 2026.
+
+\bibitem{gfs}
+National Oceanic and Atmospheric Administration,
+\emph{NOAA Global Forecast System (GFS)},
+Registry of Open Data on AWS,
+\href{https://registry.opendata.aws/noaa-gfs-bdp-pds}{registry.opendata.aws/noaa-gfs-bdp-pds}, read 24 December 2026.
+
+\bibitem{prata2024}
+F.~Prata,
+\emph{Transport of the Hunga volcanic aerosols inferred from Himawari-8/9 limb measurements},
+Atmos.\ Meas.\ Tech.\ \textbf{17} (2024), 3751--3764.
+\href{https://doi.org/10.5194/amt-17-3751-2024}{doi:10.5194/amt-17-3751-2024}.
+
+\bibitem{salawitch2023}
+R.~J. Salawitch et al.,
+\emph{Twenty Questions and Answers About the Ozone Layer: 2022 Update},
+World Meteorological Organization, Geneva, 2023.
+\href{https://csl.noaa.gov/assessments/ozone/2022/twentyquestions/}{csl.noaa.gov/assessments/ozone/2022/twentyquestions}.
+
+\bibitem{schmit2021}
+T.~Schmit,
+\emph{Meteorologists Monitor Meteor},
+CIMSS Satellite Blog, University of Wisconsin--Madison, 29 September 2021.
+\href{https://cimss.ssec.wisc.edu/satellite-blog/archives/42759}{cimss.ssec.wisc.edu/satellite-blog/archives/42759}.
+
+\bibitem{silber2026}
+E.~A. Silber et al.,
+\emph{The 2023 May 20 Queensland Superbolide: Multimodal Observations from Atmospheric Entry to Postdisruption Dust Cloud},
+Astron.\ J.\ \textbf{172} (2026), 178.
+\href{https://doi.org/10.3847/1538-3881/ae9285}{doi:10.3847/1538-3881/ae9285}.
+
+\bibitem{archivefinds2026}
+StartupBros, \emph{archive-finds}, folder \code{meteor-2025}, commit \code{20616679} of
+23 December 2026. GitHub repository,
+\href{https://github.com/StartupBros-com/archive-finds/blob/206166795f34ac1774493ab2ef33a9ffe3dd7ea6/meteor-2025/README.md}{github.com/\allowbreak StartupBros-com/\allowbreak archive-finds}.
+
+\bibitem{tsuda2018}
+T.~T. Tsuda et al.,
+\emph{Initial report on polar mesospheric cloud observations by Himawari-8},
+Atmos.\ Meas.\ Tech.\ \textbf{11} (2018), 6163--6168.
+\href{https://doi.org/10.5194/amt-11-6163-2018}{doi:10.5194/amt-11-6163-2018}.
+
+\bibitem{oscar}
+World Meteorological Organization,
+\emph{Satellite: Meteosat-9}, OSCAR database,
+\href{https://space.oscar.wmo.int/satellites/view/meteosat_9}{space.oscar.wmo.int/\allowbreak satellites/\allowbreak view/\allowbreak meteosat\_9}, read 24 December 2026.
+
+\end{thebibliography}
+}
+
+\end{document}
